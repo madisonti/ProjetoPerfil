@@ -1,0 +1,339 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+body{
+background-color: black;
+
+}
+/*--------------------- Header COBECALHO--------*/
+header{ 
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    padding: 30px;
+}
+/*--------------------- Header COBECALHO H1--------*/
+.titulo-Madison{
+  color:rgb(149, 245, 5);
+  margin-bottom: 16px;
+}
+
+/*--------------------- Header COBECALHO UL--------*/
+ul{
+  background-color: rgba(240, 248, 255, 0.342);
+  border-radius: 30px;
+}
+/*--------------------- Header COBECALHO NAV UL LI--------*/
+header > nav ul li{
+text-decoration: none;
+display: inline-block;
+padding-left:20px ;
+padding-right: 20px;
+padding-top: 3px;
+padding-bottom: 3px;
+color:greenyellow
+}
+/*--------------------- Header COBECALHO NAV A EFEITO--------*/
+ nav a:hover{
+transition:.3s;
+color: rgb(247, 240, 240);
+cursor: pointer;
+}
+
+/*--------------------- Header COBECALHO COLOR A--------*/
+li > a{  
+color:greenyellow
+}
+
+/* ----------------------------------------------MAIN CONTEINER---*/
+
+.coneteiner-apresentacao{
+  display: flex;
+  align-items: center;
+  justify-content:space-evenly;
+  background-color: rgb(0, 0, 0);
+  flex-wrap: wrap;
+  padding: 30px;
+
+}
+
+.coneteiner-apresentacao-texto {
+  width:760px;
+  display: flex;
+  gap: 100px;
+  background-color: rgb(0, 0, 0);
+  color: greenyellow;
+} 
+.coneteiner-apresentacao-controle{
+display:block;
+margin: 30px;
+}
+
+.coneteiner-apresentacao-controle > p{
+color: aliceblue;
+}
+
+.foto-ellipse{
+width: 180px;
+height: 180px;
+border-radius: 100px;
+}
+/* -------------------------------- -----------------------------Fim CONTEINER 2----------*/
+
+.coneteiner-sobre {
+display:flex;
+justify-content: center;
+flex-wrap: wrap;
+background-color:black;
+color: aliceblue;
+padding: 19px;
+
+}
+.coneteiner-sobre-mim{
+margin-bottom:10px;
+color: greenyellow;
+background-color: rgb(0, 0, 0);
+display:flex;
+padding: 2px;
+justify-content:flex-start;
+max-width: 8000px;
+}
+
+.coneteiner-sobre-descricao{
+background-color: rgb(0, 0, 0);
+display:flex;
+flex-wrap: wrap;
+max-width:700px ;
+}
+/*------------------------------------------------------------------CONTEINER HABILIDADES----*/
+.conteiner-habilidades{
+background-color: rgb(2, 2, 2);
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.conteiner-habilidades-controle{
+display:flex;
+width:340px;
+margin: 13px;
+flex-direction: column;
+background-color: rgb(3, 3, 3);
+}
+.conteiner-habilidades-controle-h2{
+color: greenyellow;
+margin-bottom: 10px;
+}
+
+.conteiner-habilidades-controle-item{
+display: flex;
+gap: 10;
+color: rgb(241, 241, 241);
+background-color: rgb(3, 3, 3);
+}
+
+label{
+width:100px;
+}
+
+span{
+width: 100px;
+margin-left: 30px;
+}
+/*---------------------------------*/
+.conteiner-projetos{
+display:flex;
+justify-content: center;
+align-items: center;
+flex-direction:column;
+background-color: rgb(3, 3, 3);
+}
+
+.coneteiner-titulo-projeto{
+display: flex;
+margin-top: 20px;
+width: 860px;
+padding-left:80px ;
+background-color: rgb(0, 0, 0);
+color: greenyellow;
+}
+.p-Projeto-t{
+color: aliceblue;
+
+}
+.conteiner-projeto-detalhes{
+display:grid;
+grid-template-columns:350px 350px;
+gap: 8px;
+}
+.item{
+border: black solid 2px;
+background-color: rgba(18, 18, 19, 0.199);
+border-radius:10px ;
+padding: 10px ;
+}
+.p-projetos{
+color: aliceblue;
+}
+
+/*----------------------------------------------------curriculo*/
+
+/*--------------------------------------------------------------------*/
+
+/*--------------------------------------*/
+
+.curriculo-profissional{
+background-color: rgb(0, 0, 0);
+display: flex;
+
+justify-content: center;
+align-items: center;
+
+}
+.conteiner-Profissional-evelopamento{
+display: flex;
+flex-direction:column;
+max-width: 300px;
+max-height: 300px;
+gap: 2px;
+padding: 5px;
+margin-bottom: 3px;
+background-color: rgba(240, 248, 255, 0.377);
+
+}
+.curriculo-profissional-h1{
+color: greenyellow;
+display: flex;
+justify-content: flex-start;
+align-items: center;
+width: 700px;
+}
+
+/*------*/
+.conteiner-h2{
+color: aliceblue;
+
+}
+.conteiner-ul{
+background: none;
+color: aliceblue;
+width: 300px;
+padding: 8px;
+}
+
+.conteiner-Profissinal{
+width: 360px;
+background-color: rgb(0, 0, 0);
+padding: 20px;
+}
+
+
+/*----------------------------------------------------------------------*/
+.conteiner-Profissinal-imagem{
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+flex-wrap: wrap;
+width: 360px;
+height: 455px;
+}
+
+.conteiner-Profissinal-imagem-perfil{
+width:280px;
+height:320px;
+padding: 18px;
+}
+
+.bt{
+width: 200px;
+height:50px;
+background-color: rgba(245, 245, 220, 0.37);
+border-radius: 20px;
+color: greenyellow;
+}
+/*--------------------------------------------------------------------*/
+
+/*---------------------- Conteiner eventos-----------------------------*/
+
+.conteiner-eventos{
+display:flex;
+justify-content: center;
+align-items: center;
+flex-direction:column;
+background-color: rgb(3, 3, 3);
+}
+
+.coneteiner-titulo-eventos{
+display: flex;
+margin-top: 20px;
+width: 860px;
+padding-left:80px ;
+background-color: rgb(0, 0, 0);
+color: greenyellow;
+}
+
+.conteiner-projeto-detalhes-eventos{
+display:grid;
+grid-template-columns:350px 350px;
+gap: 8px;
+}
+.item-eventos{
+border: rgb(7, 7, 7) solid 2px;
+background-color: rgba(18, 18, 19, 0.199);
+border-radius:10px ;
+padding: 10px ;
+}
+.p-projetos-eventos{
+color: aliceblue;
+}
+
+/*---------------- FORMES-----*/
+
+form{
+color: aliceblue;
+background-color: black;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+}
+
+label{
+width: 700px;
+}
+input{
+width: 700px;
+}
+textarea{
+width: 700px;
+}
+
+.btn3{
+background-color: green;
+border-radius: 20px;
+width: 120px;
+height: 35px;
+}
+
+footer{
+padding: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: black;
+}
+.conteiner-footer{
+background-color: black;
+display: flex;
+justify-content: center;
+align-items: center;
+color:white;
+}
