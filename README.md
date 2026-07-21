@@ -7,7 +7,7 @@
 ![EmailJS](https://img.shields.io/badge/EmailJS-FFB000?style=for-the-badge)
 
 ## 📖 Sobre o Projeto
-foi desenvolvido como **Projeto de Conclusão da Trilha Dev Full Stack da +praTi**, representando a aplicação prática dos conhecimentos adquiridos durante a formação.
+Este projeto foi desenvolvido como **Projeto de Conclusão da Trilha Dev Full Stack da +praTi**, representando a aplicação prática dos conhecimentos adquiridos durante a formação.
 
 O sistema consiste em um **portfólio profissional responsivo**, criado para apresentar minha trajetória acadêmica, experiências profissionais, habilidades técnicas, projetos, eventos e formas de contato.
 
