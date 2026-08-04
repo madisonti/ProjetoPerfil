@@ -163,7 +163,7 @@ Este projeto foi desenvolvido para:
 
 ## 👨‍💻 Autor
 
-**Mádison Santos Oliveira**
+**Mádison Santos Oliveira** /\/\/\
 **Gleice Kelly**
 
 Analista de Sistemas • Cibersegurança • Desenvolvimento Web • Educação Tecnológica
